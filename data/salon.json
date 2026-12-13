@@ -1,0 +1,20 @@
+{
+  "name": "BeautyLazery",
+  "address": "Московская область, Щёлково, микрорайон Финский, 2",
+  "floor": "1 этаж",
+  "geo": [55.936715, 37.974659],
+  "phones": ["+79104957737", "+79151679292"],
+  "whatsapp": "https://wa.me/79151679292",
+  "telegram": "https://t.me/+79151679292",
+  "vk": "https://vk.ru/public159283192",
+  "maps": "https://yandex.ru/maps/org/beautylazery/32426065758/",
+  "hours": {"open": "09:00", "close": "22:00", "days": "ежедневно"},
+  "rating": {"value": 5.0, "ratings": 416, "reviews": 304},
+  "aspects": [
+    {"name": "Персонал", "positive": 244, "total": 252},
+    {"name": "Лазерная эпиляция", "positive": 153, "total": 156},
+    {"name": "Компетентность", "positive": 129, "total": 131},
+    {"name": "Атмосфера", "positive": 74, "total": 74},
+    {"name": "Чистота", "positive": 51, "total": 52}
+  ]
+}
